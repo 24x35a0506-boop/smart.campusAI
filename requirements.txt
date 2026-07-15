@@ -1,0 +1,9 @@
+streamlit>=1.30.0
+python-dotenv>=1.0.0
+bcrypt>=4.0.1
+plotly>=5.18.0
+pandas>=2.0.0
+numpy>=1.24.0
+Pillow>=10.0.0
+streamlit-option-menu>=0.4.0
+extra-streamlit-components>=0.1.71
